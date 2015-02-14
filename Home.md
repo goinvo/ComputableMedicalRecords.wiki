@@ -17,6 +17,8 @@ References:
 * http://hiriresearch.org/category/uncategorized/
 
 * http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2274797/
+* http://jamia.oxfordjournals.org/content/early/2015/02/09/jamia.ocu013
+* http://www.napcrg.org/Conferences/AnnualMeeting/AbstractSearch?m=6&s=11983
 
 News References:
 * http://www.bostonglobe.com/business/2015/02/03/leung/PKOkXUsTSyG3tKGRwvZXnK/story.html
